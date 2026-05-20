@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1400" viewBox="0 0 2400 1400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="2400" y2="1400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#030406"/>
+      <stop offset="0.42" stop-color="#11161d"/>
+      <stop offset="0.72" stop-color="#07110f"/>
+      <stop offset="1" stop-color="#020304"/>
+    </linearGradient>
+    <linearGradient id="glassA" x1="346" y1="173" x2="2048" y2="1264" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0.35"/>
+      <stop offset="0.34" stop-color="#6EF4F1" stop-opacity="0.18"/>
+      <stop offset="0.68" stop-color="#8DF6D3" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="glassB" x1="1809" y1="143" x2="547" y2="1203" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#CAD7FF" stop-opacity="0.24"/>
+      <stop offset="0.5" stop-color="#62E4E8" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="426" y1="110" x2="1991" y2="1246" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0.62"/>
+      <stop offset="0.45" stop-color="#79F4E1" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.06"/>
+    </linearGradient>
+    <filter id="blur" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="60"/>
+    </filter>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="54" stdDeviation="70" flood-color="#000000" flood-opacity="0.62"/>
+    </filter>
+  </defs>
+  <rect width="2400" height="1400" fill="url(#bg)"/>
+  <path d="M-80 1216C300 995 647 963 962 1117C1306 1286 1614 1290 2480 908V1480H-80V1216Z" fill="#0A1512" opacity="0.86"/>
+  <path d="M-120 118C296 271 640 318 1010 214C1391 107 1789 88 2520 348V-80H-120V118Z" fill="#121A24" opacity="0.72"/>
+  <g filter="url(#blur)" opacity="0.95">
+    <path d="M155 948C506 732 871 741 1137 872C1463 1033 1728 992 2158 696" stroke="#56D9DD" stroke-opacity="0.38" stroke-width="92"/>
+    <path d="M573 176C822 351 1146 415 1478 351C1750 299 1965 348 2263 520" stroke="#91F7D5" stroke-opacity="0.19" stroke-width="100"/>
+    <path d="M-42 576C329 421 718 466 1050 651C1392 841 1712 816 2366 522" stroke="#F6FAFF" stroke-opacity="0.1" stroke-width="76"/>
+  </g>
+  <g filter="url(#shadow)">
+    <path d="M438 337C806 222 1092 226 1328 348C1570 474 1844 481 2079 368L2184 519C1907 698 1560 712 1234 553C1019 448 763 450 487 559L438 337Z" fill="url(#glassA)" stroke="url(#edge)" stroke-width="2"/>
+    <path d="M225 828C563 707 887 723 1168 872C1465 1030 1801 1026 2169 785L2238 974C1849 1241 1438 1264 1080 1072C829 937 541 923 273 1046L225 828Z" fill="url(#glassB)" stroke="url(#edge)" stroke-width="2"/>
+    <path d="M1084 194C1282 330 1493 376 1738 326C1947 283 2103 292 2268 363L2296 527C2122 438 1957 421 1760 462C1488 518 1235 463 1019 309L1084 194Z" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.18"/>
+  </g>
+  <path d="M514 564H1981" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <path d="M324 1042H2110" stroke="#FFFFFF" stroke-opacity="0.07"/>
+  <path d="M901 242L1358 1268" stroke="#FFFFFF" stroke-opacity="0.05"/>
+  <path d="M1578 168L602 1214" stroke="#FFFFFF" stroke-opacity="0.04"/>
+</svg>
